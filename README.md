@@ -70,5 +70,3 @@ The data is confidential and is not included, so the notebooks can be read but n
 ```
 pip install pandas numpy scipy matplotlib seaborn scikit-learn statsmodels statsforecast lightgbm pyarrow openpyxl python-calamine
 ```
-
-Built with Python 3.13.
